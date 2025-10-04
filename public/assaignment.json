@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1001",
+    "title": "Login Button Not Responding",
+    "description": "Customer unable to log in as the login button does not respond.",
+    "status": "In-Progress",
+    "priority": "HIGH PRIORITY",
+    "assignee": "Alice Johnson",
+    "date": "1/10/2024"
+  },
+  {
+    "id": "1002",
+    "title": "Profile Picture Upload Fails",
+    "description": "Users cannot upload a new profile picture. The system throws an error.",
+    "status": "Open",
+    "priority": "LOW  PRIORITY",
+    "assignee": "David Kim",
+    "date": "1/12/2024"
+  },
+  {
+    "id": "1003",
+    "title": "Unable to Download Invoice",
+    "description": "Customer cannot download their January invoice from the billing section.",
+    "status": "In-Progress",
+    "priority": "MEDIUM PRIORITY",
+    "assignee": "Michael Brown",
+    "date": "1/17/2024"
+  },
+  {
+    "id": "1004",
+    "title": "Slow Dashboard Loading",
+    "description": "Dashboard takes more than 30 seconds to load for some users.",
+    "status": "Open",
+    "priority": "HIGH PRIORITY",
+    "assignee": "Sophia Lee",
+    "date": "1/20/2024"
+  },
+  {
+    "id": "1005",
+    "title": "Password Reset Email Missing",
+    "description": "Password reset emails are not being sent to customers and the customer...",
+    "status": "Resolved",
+    "priority": "HIGH PRIORITY",
+    "assignee": "John Carter",
+    "date": "1/22/2024"
+  },
+  {
+    "id": "1006",
+    "title": "Mobile Layout Broken",
+    "description": "The navigation menu overlaps with content on mobile view.",
+    "status": "In-Progress",
+    "priority": "MEDIUM PRIORITY",
+    "assignee": "Emma Davis",
+    "date": "1/25/2024"
+  },
+  {
+    "id": "1007",
+    "title": "Search Feature Not Returning Results",
+    "description": "Search query returns empty results even when items exist.",
+    "status": "Open",
+    "priority": "HIGH PRIORITY",
+    "assignee": "Noah Wilson",
+    "date": "1/28/2024"
+  },
+  {
+    "id": "1008",
+    "title": "Notification Bell Not Updating",
+    "description": "Unread notifications do not increase the bell counter when items exist.",
+    "status": "In-Progress",
+    "priority": "LOW PRIORITY",
+    "assignee": "Olivia Martinez",
+    "date": "1/30/2024"
+  },
+  {
+    "id": "1009",
+    "title": "Checkout Page Crashing",
+    "description": "System crashes when customers attempt to checkout  increase the bell counter..",
+    "status": "Open",
+    "priority": "CRITICAL PRIORITY",
+    "assignee": "Liam Anderson",
+    "date": "2/02/2024"
+  },
+  {
+    "id": "1010",
+    "title": "Dark Mode Not Saving",
+    "description": "Dark mode preference resets to light mode after refresh.",
+    "status": "Resolved",
+    "priority": "LOW PRIORITY",
+    "assignee": "Isabella Thomas",
+    "date": "2/04/2024"
+  },
+  {
+    "id": "1011",
+    "title": "Reports Export CSV Empty",
+    "description": "Exported CSV files contain no data for reports  increase the bell counter..",
+    "status": "In-Progress",
+    "priority": "MEDIUM PRIORITY",
+    "assignee": "Ethan White",
+    "date": "2/06/2024"
+  },
+  {
+    "id": "1012",
+    "title": "API Returning 500 Error",
+    "description": "The /users endpoint is failing with a 500 internal server error.",
+    "status": "Open",
+    "priority": "CRITICAL PRIORITY",
+    "assignee": "Ava Scott",
+    "date": "2/08/2024"
+  }
+]
